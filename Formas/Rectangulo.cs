@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Formas
+﻿namespace Formas
 {
     public class Rectangulo : Cuadrado
     {
@@ -14,12 +10,12 @@ namespace Formas
             this.baseRectangulo = baseRectangulo;
             this.alturaRectangulo = alturaRectangulo;
         }
-        public override float CalcularArea()
+        public override double CalcularArea()
         {
             return baseRectangulo * alturaRectangulo;
         }
 
-        public override float CalcularPerimetro()
+        public override double CalcularPerimetro()
         {
             return 2 * (baseRectangulo + alturaRectangulo);
         }
